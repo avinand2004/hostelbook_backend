@@ -37,7 +37,7 @@ const app = express();
 // Middleware
 app.use(cors({
   origin: process.env.NODE_ENV === 'production' 
-    ? 'your-frontend-domain.com' 
+    ? 'https://hostelbook-frontend.vercel.app' 
     : 'http://localhost:5173',
   credentials: true
 }));
